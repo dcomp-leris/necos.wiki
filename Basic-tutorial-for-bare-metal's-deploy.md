@@ -1,7 +1,7 @@
 ## Introduction
 
 Hello there. <br><br>
-This is a little tutorial to deploy Openstack on bare-metal environment. We're using our scripts to install and configuring the required services to do that, including Openstack Services. First of all, we'll give you an overview about the environment to be deployed.
+This is a little tutorial to deploy Openstack on bare-metal environment. We're using our scripts to install and configure the required services to do that, including Openstack Services. First of all, we'll give you an overview about the environment to be deployed.
 
 ## Overview
 
