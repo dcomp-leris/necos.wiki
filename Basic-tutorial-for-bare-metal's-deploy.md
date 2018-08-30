@@ -27,6 +27,8 @@ The first step is to install and configure services on **controller node**.
 
 ### Controller node
 
+We recommend a dedicated computer to be the controller node. However, one computer can be controller and another node (like compute, block-storage, ...) at the same time.
+
 1. Execute _0-apt.sh_;
 2. Execute _1-chrony.sh_. This install and configure a Network Time Protocol (NTP) to synchronize the nodes;
 3. Execute _2-mariadb.sh_. This install a MySQL database and create a database user called _root_;
