@@ -1,6 +1,7 @@
 ## Introduction
 
-Hello there. <br>
+Hello there.<br>
+
 This is a little tutorial to deploy Openstack on bare-metal environment. We're using our scripts to install and configure the required services to do that, including Openstack Services. First of all, we'll give you an overview about the environment to be deployed.
 
 ## Overview
@@ -29,6 +30,7 @@ _**bash <script_path> [arguments]**_ <br><br>
 For instance, to execute _6-keystone.sh_, use the following command without arguments: <br><br> _**bash necos/bare-metal/controller/6-keystone.sh**_ <br>
 
 To keep it easy, the scripts are enumerated. You just need to follow the order. Another detail is that the default password to all the services is _'devstack'_. <br>
+
 The first step is to install and configure services on **controller node**.
 
 ### Controller node
