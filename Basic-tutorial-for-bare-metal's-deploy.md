@@ -1,6 +1,6 @@
 ## Introduction
 
-Hello there. <br><br>
+Hello there. <br>
 This is a little tutorial to deploy Openstack on bare-metal environment. We're using our scripts to install and configure the required services to do that, including Openstack Services. First of all, we'll give you an overview about the environment to be deployed.
 
 ## Overview
@@ -14,11 +14,11 @@ Because we use the official installation guide, using our scripts and our tutori
 * Network Service (Neutron);
 * Dashboard Service (Horizon).
 
-Explaining a little, in every Openstack environment we have a central computer called **controller**, which is the management node. It has the _identity service_, _image service_, management portions of _compute and network services_, _dashboard_, and other needed services like _database_, _NTP server_ and _message queue service_. So, it's responsible to control the other nodes of the environment.<br><br>
+Explaining a little, in every Openstack environment we have a central computer called **controller**, which is the management node. It has the _identity service_, _image service_, management portions of _compute and network services_, _dashboard_, and other needed services like _database_, _NTP server_ and _message queue service_. So, it's responsible to control the other nodes of the environment.<br>
 
 Those 'other nodes' include compute nodes, storage nodes, and other kinds of nodes (for more details, you can verify [this page](https://docs.openstack.org/install-guide/overview.html)). Because we're following the minimal installation guide, our scripts will help you to deploy only compute nodes. A compute node is a computer that has a hypervisor running on it which is responsible to operate instances. So, using the controller node is possible to instantiate virtual machines on compute nodes.<br>
 
-Like the base tutorial we follow, the computers need to have at least 2 network interfaces. One of them is used to the management network, with a fixed IP on network 10.0.0.0/24, and the other is used to provide internet connection, with IP provided by DHCP. In our scripts, we used **10.0.0.17** to controller node and **10.0.0.3x** to compute nodes. <br><br>
+Like the base tutorial we follow, the computers need to have at least 2 network interfaces. One of them is used to the management network, with a fixed IP on network 10.0.0.0/24, and the other is used to provide internet connection, with IP provided by DHCP. In our scripts, we used **10.0.0.17** to controller node and **10.0.0.3x** to compute nodes. <br>
 
 To keep it easy, we separate controller's and compute's scripts in different folders, named **controller** and **compute**. Now, let's go to the tutorial!
 
